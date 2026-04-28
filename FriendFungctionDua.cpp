@@ -26,6 +26,6 @@ int main()
 {
     manusia budi;
     pelajar pbudi;
-    budi.showNilaiPelajar(pBudi);
+    budi.showNilaiPelajar(pbudi);
     return 0;
 }
