@@ -24,3 +24,6 @@ public:
 };
 
 void siswa::displayAll(orang &a)
+{
+    cout << id << endl << a.nama;
+}
